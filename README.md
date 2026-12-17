@@ -1,5 +1,7 @@
 # RYZE Digital ESLint Rules
 
+![Run tests workflow status](https://github.com/ryze-digital/eslint-config-website/actions/workflows/run-tests.yml/badge.svg)
+
 ## Install
 
 ```bash
